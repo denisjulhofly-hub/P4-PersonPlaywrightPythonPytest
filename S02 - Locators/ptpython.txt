@@ -1,0 +1,27 @@
+ptpython is an enhanced interactive Python shell, kind of like a “super REPL” for Python.
+pra rodar soh com o terminal, linha by linha.. 
+
+
+
+Terminal:
+
+#activate virtual Evn
+> source .venv/bin/activate
+
+#check if the wrapepr as started
+> python
+
+#import playwright API , create instance and lunch the browser
+> from playwright.sync_api import sync_playwright
+> playwright = sync_api import().start()
+> browser = playwright.chromium.launch(headless=False, slow_mo=500)
+
+#  run Browser to check return
+> browser
+
+# You exeute command by command and see happening in real  time
+...
+
+>    page = browser.new_page()
+>    page.goto("https://playwright.dev/python")
+...

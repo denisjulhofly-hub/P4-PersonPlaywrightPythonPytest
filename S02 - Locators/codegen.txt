@@ -1,0 +1,4 @@
+
+# No terminal, na raiz do projeto (com .venv ativado):
+
+> playwright codegen https://playwright.dev/python
